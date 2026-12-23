@@ -18,7 +18,9 @@ import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
 const ENTRY_TITLE = 'Lantern Tide Kart GP';
+const ENTRY_TRACKS = ['Lantern Bay', 'Bamboo Mist', 'Neon Harbor'];
 const here = fileURLToPath(new URL('.', import.meta.url));
+console.log(`${ENTRY_TITLE}: tracks: ${ENTRY_TRACKS.join(', ')}`);
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 console.log(`${ENTRY_TITLE}: handing in game/ and screenshots/ to ${out}`);
 
